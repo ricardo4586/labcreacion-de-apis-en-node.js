@@ -1,0 +1,22 @@
+[
+  {
+    "id": 101,
+    "name": "Laptop",
+    "categoryId": 1
+  },
+  {
+    "id": 102,
+    "name": "Tostadora",
+    "categoryId": 2
+  },
+  {
+    "id": 103,
+    "name": "El Señor de los Anillos",
+    "categoryId": 3
+  },
+  {
+    "id": 104,
+    "name": "Teléfono inteligente",
+    "categoryId": 1
+  }
+]
